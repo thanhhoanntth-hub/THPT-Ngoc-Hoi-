@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông tin tuyển sinh - THPT Ngọc Hồi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dropdown:hover .dropdown-menu { display: block; }
+    </style>
+    <style>
+        .dropdown:hover .dropdown-menu { display: block; }
+        .news-card:hover .news-image { transform: scale(1.1); }
+    </style>
+</head>
+</style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <header class="bg-[#003366] text-white sticky top-0 z-[100] shadow-2xl border-b-2 border-yellow-500">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src=" https://thanhtri.hanoi.shieldixcloud.com/UploadImages/news/2025/thcslienninh/2025_3/27/images-5_273202560.jpg?w=1130" class="w-12 h-12 rounded-full border-2 border-white object-cover">
+                <div>
+                    <h1 class="text-xl font-bold uppercase tracking-tighter">THPT Ngọc Hồi</h1>
+                    <p class="text-[10px] text-yellow-400 uppercase tracking-widest">Trường đạt chuẩn Quốc gia</p>
+                </div>
+            </div>
+
+            <nav class="hidden lg:flex space-x-10 font-bold text-sm uppercase">
+                <a href="index.html" class="hover:text-yellow-400 transition">Trang chủ</a>
+                
+                <div class="relative dropdown">
+                    <button class="hover:text-yellow-400 flex items-center focus:outline-none">
+                        GIỚI THIỆU <span class="ml-1 text-[10px]">▼</span>
+                    </button>
+                    <div class="absolute hidden dropdown-menu bg-white text-blue-900 mt-2 py-2 w-56 rounded shadow-2xl border-t-4 border-yellow-600">
+                        <a href="lich-su.html" class="block px-4 py-3 hover:bg-gray-100 border-b border-gray-100">Lịch sử nhà trường</a>
+                        <a href="to-chuyen-mon.html" class="block px-4 py-3 hover:bg-gray-100 border-b border-gray-100">Tổ chuyên môn</a>
+                        <a href="ban-giam-hieu.html" class="block px-4 py-3 hover:bg-gray-100">Ban giám hiệu</a>
+                    </div>
+                </div>
+
+                <div class="relative dropdown">
+                    <button class="hover:text-yellow-400 flex items-center focus:outline-none">
+                        TUYỂN SINH <span class="ml-1 text-[10px]">▼</span>
+                    </button>
+                    <div class="absolute hidden dropdown-menu bg-white text-blue-900 mt-2 py-2 w-60 rounded shadow-2xl border-t-4 border-yellow-600">
+                        <a href="thong-tin-tuyen-sinh.html" class="block px-4 py-3 hover:bg-gray-100 border-b border-gray-100">Thông tin tuyển sinh</a>
+                        <a href="huong-dan-tuyen-sinh.html" class="block px-4 py-3 hover:bg-gray-100">Hướng dẫn tuyển sinh</a>
+                    </div>
+                </div>
+
+                <a href="hoat-dong.html" class="hover:text-yellow-400 transition">Tin tức & Sự kiện</a>
+                <a href="lien-he.html" class="hover:text-yellow-400 transition">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+    <section class="bg-blue-50 py-12 border-b">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-[#003366] uppercase tracking-wide">Tin tức & Sự kiện nổi bật</h2>
+            <div class="w-24 h-1 bg-yellow-500 mx-auto mt-4"></div>
+        </div>
+    </section>
+
+    <main class="container mx-auto py-12 px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="news-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-2xl flex flex-col">
+                <div class="relative overflow-hidden h-52">
+                    <img src="https://scontent.fhan14-5.fna.fbcdn.net/v/t39.30808-6/668101933_1286429067009042_5621926155919875320_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=bMeZd0IAincQ7kNvwEMRgqN&_nc_oc=Adpj--21VKby_76sVSuMsD7ltisMT_riW6bK1OEmuxmv_FsILr5SjCIJrOvvnR_NsnNsRIdwdnKlKC7pvaFZc6LH&_nc_zt=23&_nc_ht=scontent.fhan14-5.fna&_nc_gid=T-MVXmA3bAyuX0f5NKsDMA&_nc_ss=7a3a8&oh=00_Af2OZXxeVm2jYOpcB0Jnsce6LjH9_LjV40rGSoXNTmXE8g&oe=69E2BF2F" 
+                         class="news-image w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 left-4 bg-yellow-500 text-[#003366] text-[10px] font-bold px-3 py-1 rounded-full uppercase">Sự kiện</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <p class="text-gray-400 text-xs mb-2 italic">11 Tháng 04, 2026</p>
+                    <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2 hover:text-blue-700 cursor-pointer">
+                        TRƯỜNG THPT NGỌC HỒI ĐĂNG CAI TỔ CHỨC NGÀY HỘI “HỌC SINH 3 RÈN LUYỆN”, “HỌC SINH 3 TỐT” CẤP THÀNH PHỐ NĂM 2026
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3 mb-4">
+                        Sáng ngày 11/4/2026, Thành đoàn Hà Nội tổ chức Ngày hội “Học sinh 3 rèn luyện”,“Học sinh 3 tốt” cấp Thành phố năm 2026 tại Trường THPT Ngọc Hồi với sự tham dự của ...
+                    </p>
+                    <a href="https://thptngochoi.edu.vn/%e2%9c%a8-%f0%9f%92%99-truong-thpt-ngoc-hoi-dang-cai-to-chuc-ngay-hoi-hoc-sinh-3-ren-luyen-hoc-sinh-3-tot-cap-thanh-pho-nam-2026-%f0%9f%92%99-%e2%9c%a8/" class="text-blue-600 font-bold text-xs uppercase tracking-widest hover:text-yellow-600 transition">
+                        Xem chi tiết &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <div class="news-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-2xl flex flex-col">
+                <div class="relative overflow-hidden h-52">
+                    <img src="https://thptngochoi.edu.vn/wp-content/uploads/2026/04/HNM-500-1024x683.jpg" 
+                         class="news-image w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase">Sự kiện</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <p class="text-gray-400 text-xs mb-2 italic">01 Tháng 04, 2026</p>
+                    <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">
+                        DẤU ẤN TRẢI NGHIỆM NGOẠI KHÓA ĐÁNG NHỚ CỦA HỌC SINH KHỐI 10
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3 mb-4">
+                        Trong hai ngày 28–29/3/2026, hơn 500 học sinh khối 10 Trường THPT Ngọc Hồi đã tham gia chương trình trải nghiệm ngoại khóa tại...
+                    </p>
+                    <a href="https://thptngochoi.edu.vn/dau-an-trai-nghiem-ngoai-khoa-dang-nho-cua-hoc-sinh-khoi-10/" class="text-blue-600 font-bold text-xs uppercase tracking-widest hover:text-yellow-600 transition">
+                        Xem chi tiết &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <div class="news-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-2xl flex flex-col">
+                <div class="relative overflow-hidden h-52">
+                    <img src="https://thptngochoi.edu.vn/wp-content/uploads/2026/03/z7655354762211_debc25b1a79c22ec04960b69e36d9cd1-1024x576.jpg" 
+                         class="news-image w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 left-4 bg-green-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase">Giáo dục</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <p class="text-gray-400 text-xs mb-2 italic">25 Tháng 03, 2026</p>
+                    <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">
+                        VINH DANH GIÁO VIÊN VÀ HỌC SINH CÓ THÀNH TÍCH XUẤT SẮC TRONG KÌ THI HỌC SINH GIỎI CẤP CỤM NĂM HỌC 2025-2026
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3 mb-4">
+                        Chiều ngày 25/3/2026, trong không khí trang trọng, nhà trường đã tổ chức vinh danh và trao khen thưởng cho đội ngũ giáo viên ôn luyện cùng các em học sinh đạt thành tích cao trong Kỳ thi Học sinh giỏi các ...
+                    </p>
+                    <a href="https://thptngochoi.edu.vn/vinh-danh-giao-vien-va-hoc-sinh-co-thanh-tich-xuat-sac-trong-ki-thi-hoc-sinh-gioi-cap-cum-nam-hoc-2025-2026/" class="text-blue-600 font-bold text-xs uppercase tracking-widest hover:text-yellow-600 transition">
+                        Xem chi tiết &rarr;
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-16 flex justify-center space-x-2">
+            <div class="mt-16 flex justify-center space-x-2">
+    <a href="hoat-dong.html" class="w-10 h-10 flex items-center justify-center border rounded bg-[#003366] text-white">1</a>
+    
+    <a href="tin-tuc-2.html" class="w-10 h-10 flex items-center justify-center border rounded hover:bg-[#003366] hover:text-white transition">2</a>
+    
+        </div>
+        </div>
+
+    </main>
+<footer class="bg-slate-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h4 class="text-white font-bold text-lg mb-2">TRƯỜNG TRUNG HỌC PHỔ THÔNG NGỌC HỒI</h4>
+            <p class="text-sm">Địa chỉ: Xã Ngũ Hiệp, Huyện Thanh Trì, Thành phố Hà Nội, Việt Nam | Điện thoại: 02438615361 | Email : c3ngochoi@hanoiedu.vn </p>
+            
+    </footer>
+    </body>
+</html>
